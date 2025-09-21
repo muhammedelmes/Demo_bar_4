@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <title>Bar Chart</title>
+    <style>
+      .chart-container {
+        width: 100%; /* flexible width */
+        max-width: 800px; /* keep desktop max */
+        aspect-ratio: 800 / 550; /* auto height ratio */
+        border: 1px solid #ccc;
+        background-color: rgb(251, 192, 151);
+        padding: 10px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .chart-title {
+        font-size: 18px;
+        margin-top: 10px;
+        margin-left: 10px;
+        margin-bottom: 20px;
+        font-weight: bold;
+        text-align: left;
+      }
+      .chart-description {
+        font-size: 14px;
+        margin-left: 10px;
+        padding-bottom: 4%;
+        text-align: left;
+        margin-bottom: 5px;
+        color: #555;
+      }
+      .chart-body {
+        flex: 1;
+        min-height: 0;
+      }
+      .chart-footer {
+        font-size: 12px;
+        margin-left: 10px;
+        text-align: left;
+        margin-top: 5px;
+        margin-bottom: 10px;
+        color: #888;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="chart-container">
+      <div class="chart-title">Sales Overview</div>
+      <div class="chart-description">
+        This chart shows product sales across different quarters.
+      </div>
+      <div id="chart" class="chart-body"></div>
+      <div class="chart-footer">Source: Company Data</div>
+    </div>
+    <script src="bar.js"></script>
+  </body>
+</html>
